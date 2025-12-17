@@ -1,4 +1,4 @@
-﻿// Georgy Treshchev 2024.
+// Georgy Treshchev 2024.
 
 #include "ArchiverZip/RuntimeArchiverZip.h"
 

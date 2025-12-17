@@ -1,9 +1,22 @@
-﻿// Georgy Treshchev 2024.
+// Georgy Treshchev 2024.
 
 #pragma once
 
 #include <string>
 #include "Misc/CString.h"
+
+//------------------------------------------------------------------
+// From UnrealTypeTraits.h
+
+/**
+ * TIsSame
+ *
+ * Unreal implementation of std::is_same trait.
+ */
+template<typename A, typename B>    struct TIsSame { enum { Value = false }; };
+template<typename T>                struct TIsSame<T, T> { enum { Value = true }; };
+
+//------------------------------------------------------------------
 
 /**
  * Common functions that are used in tar operations
